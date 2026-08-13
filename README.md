@@ -68,9 +68,9 @@ delta is [evaluated](https://en.wikipedia.org/wiki/Backpropagation) by:
 ```
 where: <br>
 `f'(S_j)` - derivative of activation function; <br>
-`S_j` - input signal for j-th node.
+`S_j` - input signal for j-th output node.
 
-Node input signal is:
+Node input signal for hidden or output layer is:
 ```
 S_j = sum(y_i * w_ij)                  (4)
 ```
@@ -85,7 +85,7 @@ For hidden layer node Delta coefficient evaluated by:
 where: <br>
 `w_jk` - weight between j-th node (located closer to input layer) and k-th node (located closer to output layer); <br>
 `δ_k` - delta coefficient for k-th node (located closer to output layer);
-        the coefficient `δ_k` has already been calculated earlier by according to formula (3) or (4)
+        the coefficient `δ_k` has already been calculated earlier by according to formula (2) or (3)
         if k-th node in output layer, and by formula (5) in previous iteration if k-th node in other layers.  
 
 ## How to Use The Jar Library
