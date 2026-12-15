@@ -121,6 +121,30 @@ After that you can add package to dependencies
 </dependency>
 ```
 
+<details>
+<summary><b>Gradle (Kotlin DSL)</b></summary>
+
+Configure your GitHub Personal Access Token (PAT) in `~/.gradle/gradle.properties` (`gpr.user` and `gpr.key`)
+or environment variables. Then add the repository and dependency to your `build.gradle.kts`:
+
+```kotlin
+repositories {
+    mavenCentral()
+    maven {
+        url = uri("https://maven.pkg.github.com/NeuroMachinesLab/perceptron")
+        credentials {
+            username = project.findProperty("gpr.user") as String? ?: System.getenv("GITHUB_ACTOR")
+            password = project.findProperty("gpr.key") as String? ?: System.getenv("GITHUB_TOKEN")
+        }
+    }
+}
+
+dependencies {
+    implementation("ai.neuromachines:perceptron:3.2")
+}
+```
+</details>
+
 2. Or you can get JAR package from [JitPack](https://jitpack.io/#NeuroMachinesLab/perceptron) repository without PAT.
 Add repository to you maven project
 ```xml
@@ -149,3 +173,19 @@ and add dependency
 ```
 Please note that the groupId is different from the package on GitHub Packages.
 This is expected, this is how JitPack works.
+
+<details>
+<summary><b>Gradle (Kotlin DSL)</b></summary>
+Add the repository and dependency to your `build.gradle.kts`:
+
+```kotlin
+repositories {
+    mavenCentral()
+    maven { url = uri("https://jitpack.io") }
+}
+
+dependencies {
+    implementation("com.github.NeuroMachinesLab:perceptron:3.2")
+}
+```
+</details>
