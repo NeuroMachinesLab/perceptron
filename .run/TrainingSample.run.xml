@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="TrainingSample" type="Application" factoryName="Application" nameIsGenerated="true">
-    <option name="MAIN_CLASS_NAME" value="ai.neuromachines.examples.TrainingSample" />
+    <option name="MAIN_CLASS_NAME" value="ai.neuromachines.perceptron.examples.TrainingSample" />
     <module name="examples" />
     <extension name="coverage">
       <pattern>

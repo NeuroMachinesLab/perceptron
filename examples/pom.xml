@@ -4,14 +4,14 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>ai.neuromachines</groupId>
+    <groupId>ai.neuromachines.perceptron</groupId>
     <artifactId>examples</artifactId>
     <version>1.0</version>
     <description>Examples for Rumelhart's Multilayer Perceptron</description>
 
     <properties>
-        <maven.compiler.source>25</maven.compiler.source>
-        <maven.compiler.target>25</maven.compiler.target>
+        <maven.compiler.source>27</maven.compiler.source>
+        <maven.compiler.target>27</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
@@ -19,7 +19,7 @@
         <dependency>
             <groupId>ai.neuromachines</groupId>
             <artifactId>perceptron</artifactId>
-            <version>3.0</version>
+            <version>3.2</version>
         </dependency>
     </dependencies>
 

@@ -8,7 +8,7 @@ Implements pure java [Multilayer Perceptron](https://en.wikipedia.org/wiki/Multi
 with one of the [Activation Functions](https://en.wikipedia.org/wiki/Activation_function)
 and [Backpropagation](https://en.wikipedia.org/wiki/Backpropagation) training algorithm.
 
-📰 See an [example](examples/src/main/java/ai/neuromachines/examples/TrainingSample.java) of use.
+📰 See an [example](examples/src/main/java/ai/neuromachines/perceptron/examples/TrainingSample.java) of use.
 
 ## Activation Functions
 
@@ -90,7 +90,7 @@ where: <br>
 
 ## How to Use The Jar Library
 
-There are 2 cases for get JAR package (~50 Kb).
+There are 2 cases for get JAR package.
 
 1. Get JAR from GitHub [Packages](https://github.com/orgs/NeuroMachinesLab/packages?repo_name=perceptron).
 In this case you [should](https://stackoverflow.com/questions/72732582/using-github-packages-without-personal-access-token)
@@ -117,7 +117,7 @@ After that you can add package to dependencies
 <dependency>
     <groupId>ai.neuromachines</groupId>
     <artifactId>perceptron</artifactId>
-    <version>3.1</version>
+    <version>3.2</version>
 </dependency>
 ```
 
@@ -144,7 +144,7 @@ and add dependency
 <dependency>
     <groupId>com.github.NeuroMachinesLab</groupId>
     <artifactId>perceptron</artifactId>
-    <version>3.1</version>
+    <version>3.2</version>
 </dependency>
 ```
 Please note that the groupId is different from the package on GitHub Packages.
